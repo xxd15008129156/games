@@ -1,0 +1,12 @@
+{
+  "name": "deep-sea-fishing-html",
+  "version": "2.3.1",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "generate-config": "node tools/generate-config.mjs",
+    "sync-config": "node tools/sync-config.mjs",
+    "build": "node tools/build-html.mjs",
+    "build-all": "node tools/generate-config.mjs && node tools/build-html.mjs"
+  }
+}

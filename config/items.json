@@ -1,0 +1,102 @@
+{
+  "version": "2.3.1",
+  "items": [
+    {
+      "id": "freeze",
+      "name": "冰冻",
+      "icon": "freeze",
+      "unlockExp": 300,
+      "unlockCoin": 15000,
+      "costPerUse": 800,
+      "duration": 10,
+      "cooldown": 28,
+      "description": "10 秒内全场鱼速降至 15%",
+      "effect": {
+        "type": "speed_multiplier",
+        "speedMultiplier": 0.15
+      }
+    },
+    {
+      "id": "rapid",
+      "name": "极速",
+      "icon": "rapid",
+      "unlockExp": 900,
+      "unlockCoin": 38000,
+      "costPerUse": 1600,
+      "duration": 10,
+      "cooldown": 35,
+      "description": "10 秒内射速提升至 220%",
+      "effect": {
+        "type": "fire_interval_multiplier",
+        "intervalMultiplier": 0.45
+      }
+    },
+    {
+      "id": "net",
+      "name": "大网",
+      "icon": "net",
+      "unlockExp": 2200,
+      "unlockCoin": 85000,
+      "costPerUse": 3200,
+      "duration": 0.8,
+      "effectDuration": 0.8,
+      "cooldown": 22,
+      "description": "立即捕获最密集区域内的鱼，奖励为 85%",
+      "effect": {
+        "type": "cluster_capture",
+        "radius": 190,
+        "rewardMultiplier": 0.85
+      }
+    },
+    {
+      "id": "laser",
+      "name": "激光",
+      "icon": "laser",
+      "unlockExp": 5200,
+      "unlockCoin": 180000,
+      "costPerUse": 6500,
+      "duration": 10,
+      "cooldown": 45,
+      "description": "10 秒持续激光，穿透命中直线鱼群",
+      "effect": {
+        "type": "laser",
+        "damagePerSecond": 5000,
+        "width": 18
+      }
+    },
+    {
+      "id": "bomb",
+      "name": "炸弹",
+      "icon": "bomb",
+      "unlockExp": 11000,
+      "unlockCoin": 360000,
+      "costPerUse": 12000,
+      "duration": 0.6,
+      "effectDuration": 0.6,
+      "cooldown": 38,
+      "description": "立即对最密集区域造成 18000 点范围伤害",
+      "effect": {
+        "type": "area_damage",
+        "radius": 260,
+        "damage": 18000
+      }
+    },
+    {
+      "id": "lure",
+      "name": "高级诱饵",
+      "icon": "lure",
+      "unlockExp": 20000,
+      "unlockCoin": 680000,
+      "costPerUse": 22000,
+      "duration": 10,
+      "cooldown": 300,
+      "cooldownIncludesDuration": true,
+      "description": "10 秒内显著提升稀有、史诗和传说生物的出现概率，冷却 5 分钟",
+      "effect": {
+        "type": "high_value_spawn",
+        "strength": 5.2,
+        "threshold": 0.42
+      }
+    }
+  ]
+}

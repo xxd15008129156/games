@@ -1,0 +1,32 @@
+{
+  "version": "2.3.1",
+  "sampleInterval": 5,
+  "windowDuration": 60,
+  "adjustmentInterval": 15,
+  "minFactor": 0.82,
+  "maxFactor": 1.38,
+  "initialFactor": 1,
+  "smoothing": 0.35,
+  "deadZone": 0.1,
+  "consecutiveRequired": 2,
+  "hpMultiplierRange": [
+    0.9,
+    1.35
+  ],
+  "speedMultiplierGain": 0.12,
+  "spawnIntervalGain": 0.18,
+  "highValueWeightGain": 0.22,
+  "coinRewardRange": [
+    0.88,
+    1.08
+  ],
+  "expRewardRange": [
+    0.92,
+    1.04
+  ],
+  "combo": {
+    "windowSeconds": 3,
+    "bonusPerCapture": 0.05,
+    "maxBonus": 0.5
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "version": "2.3.1",
+  "bounty": {
+    "enabled": true,
+    "first": 8,
+    "interval": 35,
+    "duration": 15,
+    "bonus": 0.5
+  },
+  "chest": {
+    "enabled": true,
+    "firstCheckSeconds": 60,
+    "checkIntervalSeconds": 60,
+    "chancePerCheck": 0.7,
+    "fallDurationSeconds": 1.2,
+    "staySeconds": 30,
+    "radius": 46,
+    "expireBlinkSeconds": 5,
+    "maxHp": 100,
+    "hitsToBreak": 16,
+    "laserBreakSeconds": 4,
+    "bombDamagePercent": 0.28,
+    "coinBase": 3000,
+    "coinPerCannonLevel": 2200,
+    "coinRandomRange": [
+      0.85,
+      1.25
+    ],
+    "expBase": 80,
+    "expPerCannonLevel": 55,
+    "expRandomRange": [
+      0.9,
+      1.15
+    ]
+  }
+}
